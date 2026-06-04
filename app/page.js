@@ -47,6 +47,7 @@ export default async function Home() {
             <div className="mb-16">
               <StoreCarousel />
             </div>
+            
 
             {/* Instagram Reel */}
           </div>
